@@ -1,0 +1,454 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5fb;
+  color: #333;
+}
+
+/* Navigation bar */
+.navbar {
+  background: #5146b5;
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.add-link {
+  background: #ffcf70;
+  color: #333 !important;
+  padding: 10px 15px;
+  border-radius: 7px;
+}
+
+/* Home page */
+.container {
+  max-width: 1100px;
+  margin: 45px auto;
+  padding: 20px;
+}
+
+.container h1,
+.form-container h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 30px;
+  outline: none;
+}
+
+.search-box:focus,
+.note-form input:focus,
+.note-form textarea:focus {
+  border-color: #5146b5;
+}
+
+/* Notes grid */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.note-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+  overflow-wrap: anywhere;
+}
+
+.note-card h3 {
+  color: #5146b5;
+  margin-bottom: 12px;
+}
+
+.note-card p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  white-space: pre-wrap;
+}
+
+.note-card small {
+  color: #888;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: #ffc857;
+  color: #333;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.empty-message {
+  color: #888;
+  padding: 20px 0;
+}
+
+/* Add and edit forms */
+.form-container {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.note-form label {
+  font-weight: bold;
+}
+
+.note-form input,
+.note-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.note-form textarea {
+  resize: vertical;
+}
+
+.save-btn {
+  background: #5146b5;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: #3e3595;
+}
+
+/* Mobile responsive design */
+@media (max-width: 800px) {
+  .notes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navbar {
+    padding: 18px 5%;
+  }
+}
+
+@media (max-width: 550px) {
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .container {
+    margin: 20px auto;
+  }
+
+  .form-container {
+    margin: 25px 15px;
+    padding: 20px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5fb;
+  color: #333;
+}
+
+/* Navigation bar */
+.navbar {
+  background: #5146b5;
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.add-link {
+  background: #ffcf70;
+  color: #333 !important;
+  padding: 10px 15px;
+  border-radius: 7px;
+}
+
+/* Home page */
+.container {
+  max-width: 1100px;
+  margin: 45px auto;
+  padding: 20px;
+}
+
+.container h1,
+.form-container h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 30px;
+  outline: none;
+}
+
+.search-box:focus,
+.note-form input:focus,
+.note-form textarea:focus {
+  border-color: #5146b5;
+}
+
+/* Notes grid */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.note-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+  overflow-wrap: anywhere;
+}
+
+.note-card h3 {
+  color: #5146b5;
+  margin-bottom: 12px;
+}
+
+.note-card p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+  white-space: pre-wrap;
+}
+
+.note-card small {
+  color: #888;
+}
+
+.card-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: #ffc857;
+  color: #333;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.empty-message {
+  color: #888;
+  padding: 20px 0;
+}
+
+/* Add and edit forms */
+.form-container {
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.note-form label {
+  font-weight: bold;
+}
+
+.note-form input,
+.note-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.note-form textarea {
+  resize: vertical;
+}
+
+.save-btn {
+  background: #5146b5;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: #3e3595;
+}
+
+/* Mobile responsive design */
+@media (max-width: 800px) {
+  .notes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .navbar {
+    padding: 18px 5%;
+  }
+}
+
+@media (max-width: 550px) {
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .container {
+    margin: 20px auto;
+  }
+
+  .form-container {
+    margin: 25px 15px;
+    padding: 20px;
+  }
+}
